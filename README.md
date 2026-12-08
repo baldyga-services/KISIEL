@@ -18,8 +18,8 @@ A Raspberry Pi monitoring station that I can reach securely from anywhere and re
 
 ## Roadmap
 
-- [ ] Raspberry Pi base setup
-- [ ] Remote access with Tailscale
+- [x] Raspberry Pi base setup
+- [x] Remote access with Tailscale
 - [ ] Prometheus and Grafana with Docker Compose
 - [ ] Alerting
 - [ ] Rebuild the Pi with Ansible
